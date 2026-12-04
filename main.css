@@ -1,0 +1,276 @@
+/* epilogue-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Epilogue';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/epilogue-v20-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* epilogue-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Epilogue';
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/epilogue-v20-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* ------------------------------------------------------------------------------------------------------------------------------------------------- */
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+   color:#d0c3c3;
+}
+
+a{
+    text-decoration: none;
+    display: block;
+}
+
+ol,ul,img{
+    list-style: none;
+}
+
+.container{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* -------------------------Header----------------Style--------------------Start---------------------------- */
+
+.site__header{
+    margin-top: 32px;
+}
+
+.header__wrapper{
+    display: flex;
+    align-items: center;
+}
+
+.header__logo{
+    margin-right: 60px;
+}
+nav{
+    display: flex;
+    align-items: center;
+}
+
+
+.header__list{
+    display: flex;
+    gap: 40px;
+    margin-right: 650px;
+}
+
+.header__link{
+    font-family: Epilogue;
+    font-weight: 400px;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    color: #686868;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.header__link:hover{
+    color: black;
+      
+}
+
+.header__item:hover .link__list{
+    top: 60px;
+    padding-bottom: 10px;
+}
+
+
+.login{
+    gap: 40px;
+    display: flex;
+    
+}
+
+.login__link{
+    border: 2px solid #686868;
+    width: 104;
+    height: 42;
+    opacity: 1;
+    border-radius: 14px;
+    padding: 13px;
+    font-family: Epilogue;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    padding: 10px;
+    padding-bottom: 10px;
+
+}
+
+.login__link:hover{
+    border: 2px solid #151515;
+    color: #151515;
+}
+
+.link__list{
+    width: 153px;
+    height: 160px;
+    border-radius: 10px;
+    gap: 30px;
+    position: absolute;
+    left: 150px;
+    top: -300px;
+    background-color: rgb(225, 225, 225);
+    padding-bottom: 10px;
+    color: #686868;
+    padding: 20px;
+    border: 1px solid white;
+    
+}
+
+.link__text{
+    margin-bottom: 16px;
+    font-family: Epilogue;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    font-weight: 400;
+    color: rgba(104, 104, 104, 1);
+    display: flex;
+    margin-left: 15px;
+    gap: 10px;
+
+}
+.link__text:hover{
+    color: black;
+}
+
+.link__text1::before{
+    display: block;
+    display: flex;
+    width: 14px;
+    height: 16px;
+    content: "";
+    background-image: url(./images/List.svg);
+    display: flex;
+}
+.link__text2::before{
+    display: block;
+    width: 16px; ;
+    height: 16px; ;
+    content: "";
+    background-image: url(./images/calendar.svg);
+}
+.link__text3::before{
+    display: block;
+    width:12px ;
+    height:16px;
+    content: "";
+    background-image: url(./images/Bell.svg);
+}
+.link__text4::before{
+    display: block;
+    width: 16px;
+    height:16px;
+    content: "";
+    background-image: url(./images/Combined\ Shape.svg);
+}
+
+
+.company__list{
+    position: absolute;
+    top: -300px;
+    width: 116px;
+    height: 128px;
+    background-color: #f2efef;
+    padding: 24px;
+    border-radius: 10px;
+}
+
+.company__link{
+    background-color: #f2efef;
+    color: rgb(98, 92, 92);
+    margin-bottom: 16px;
+    
+}
+
+.company__link:hover{
+    color: black;
+}
+
+.header__item:hover .company__list{
+    top: 60px;
+}
+
+
+/* ---------------------Hero---------------------Style---------------------Start------------------------ */
+
+.hero{
+    margin-top: 80px;
+}
+.hero__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero__title{
+    font-family: Epilogue;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 80px;
+    line-height: 80px;
+    letter-spacing: -1.11px;
+    color: black;
+    width: 540px;
+    margin-bottom: 48px;
+}
+
+.hero__info{
+    font-family: Epilogue;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-weight: 400;
+    width: 445px;
+    margin-bottom: 51px;
+}
+
+.hero__link{
+    width: 163px;
+    top: 578px;
+    left: 135px;
+    opacity: 1;
+    height: 56;
+    background: rgba(21, 21, 21, 1);
+    padding: 15px;
+    text-align: center;
+    color: white;
+    font-family: Epilogue;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: -0.25px;
+    text-align: center;
+    font-weight: 700;
+    border-radius: 15px;
+    margin-bottom: 108px;
+    border: 1px solid rgba(21, 21, 21, 1)
+}
+
+.hero__link:hover{
+    background-color: white;
+    color:black;
+    border: 1px solid rgba(21, 21, 21, 1)
+}
